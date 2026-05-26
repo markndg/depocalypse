@@ -1,0 +1,12 @@
+{
+  "name": "scoped-dupes-fixture",
+  "version": "0.0.1",
+  "dependencies": {
+    "@types/node": "20.0.0",
+    "@jridgewell/sourcemap-codec": "1.4.15",
+    "alpha": "1.0.0",
+    "beta": "1.0.0",
+    "gamma": "1.0.0",
+    "delta": "1.0.0"
+  }
+}

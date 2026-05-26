@@ -1,0 +1,10 @@
+[project]
+name = "python-basic"
+version = "1.0.0"
+dependencies = [
+  "django>=4.2",
+  "requests",
+]
+
+[dependency-groups]
+dev = ["pytest>=7.0"]

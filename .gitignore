@@ -1,0 +1,13 @@
+node_modules
+dist
+coverage
+.vitest-temp
+*.log
+.DS_Store
+.idea
+.vscode
+.env
+.env.*
+!.env.example
+depocalypse-report
+test/fixtures/**/node_modules

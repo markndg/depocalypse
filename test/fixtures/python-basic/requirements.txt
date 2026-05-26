@@ -1,0 +1,2 @@
+# Extra direct dep not in pyproject
+flask==3.0.0

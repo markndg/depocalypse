@@ -1,0 +1,9 @@
+{
+  "name": "perfect-fixture",
+  "version": "1.0.0",
+  "license": "MIT",
+  "dependencies": {
+    "tiny-a": "1.0.0",
+    "tiny-b": "1.0.0"
+  }
+}

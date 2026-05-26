@@ -1,0 +1,8 @@
+{
+  "name": "cursed-fixture",
+  "version": "0.0.1",
+  "dependencies": {
+    "alpha": "1.0.0",
+    "beta": "1.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "minimal-fixture",
+  "version": "1.0.0",
+  "license": "MIT",
+  "dependencies": {
+    "left-pad": "1.0.1",
+    "lodash": "4.17.21"
+  },
+  "devDependencies": {
+    "debug": "4.3.4"
+  }
+}

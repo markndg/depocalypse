@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "image": "hero-atlas.png",
+  "atlasWidth": 1681,
+  "atlasHeight": 936,
+  "badgeWidth": 772,
+  "badgeHeight": 138,
+  "badges": {
+    "score-000": { "score": 0,   "title": "Cornetto Clean",     "x": 48,  "y": 45,  "w": 772, "h": 135 },
+    "score-001": { "score": 1,   "title": "Greater Good",       "x": 48,  "y": 195, "w": 772, "h": 146 },
+    "score-002": { "score": 2,   "title": "Last Orders",        "x": 48,  "y": 350, "w": 772, "h": 133 },
+    "score-031": { "score": 31,  "title": "Infection Detected", "x": 48,  "y": 492, "w": 772, "h": 142 },
+    "score-033": { "score": 33,  "title": "Hunted",             "x": 48,  "y": 641, "w": 772, "h": 118 },
+    "score-051": { "score": 51,  "title": "You Opened It",      "x": 48,  "y": 766, "w": 772, "h": 121 },
+    "score-061": { "score": 61,  "title": "Strange Rituals",    "x": 890, "y": 45,  "w": 770, "h": 149 },
+    "score-071": { "score": 71,  "title": "Seen Things",        "x": 890, "y": 200, "w": 770, "h": 160 },
+    "score-081": { "score": 81,  "title": "Too Deep",           "x": 890, "y": 378, "w": 770, "h": 149 },
+    "score-100": { "score": 100, "title": "No Recovery Plan",   "x": 890, "y": 535, "w": 770, "h": 174 },
+    "hidden-101": { "score": 101, "title": "Beyond Repair",     "x": 890, "y": 718, "w": 770, "h": 176 }
+  }
+}

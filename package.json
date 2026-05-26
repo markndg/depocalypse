@@ -1,0 +1,74 @@
+{
+  "name": "depocalypse",
+  "version": "0.1.0",
+  "description": "A comedic but useful dependency horror visualizer for Node.js projects. Scan your dependency tree and discover the cosmic terror within.",
+  "keywords": [
+    "cli",
+    "dependencies",
+    "npm",
+    "audit",
+    "visualizer",
+    "horror",
+    "lockfile",
+    "package-lock",
+    "report",
+    "badge"
+  ],
+  "license": "MIT",
+  "author": "Depocalypse contributors",
+  "homepage": "https://github.com/depocalypse/depocalypse#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/depocalypse/depocalypse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/depocalypse/depocalypse/issues"
+  },
+  "type": "module",
+  "bin": {
+    "depocalypse": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "assets/badges/hero-atlas.png",
+    "assets/badges/hero-atlas.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "picocolors": "^1.1.1",
+    "pngjs": "^7.0.0",
+    "smol-toml": "^1.3.1",
+    "yaml": "^2.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/pngjs": "^6.0.5",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^4.1.7"
+  }
+}

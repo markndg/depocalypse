@@ -1,0 +1,4 @@
+github.com/gorilla/mux v1.8.1 h1:AKf9b4Y2Z0jA9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9=
+github.com/gorilla/mux v1.8.1/go.mod h1:AKf9b4Y2Z0jA9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9=
+golang.org/x/crypto v0.23.0 h1:AKf9b4Y2Z0jA9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9=
+golang.org/x/crypto v0.23.0/go.mod h1:AKf9b4Y2Z0jA9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9m9=
