@@ -9,5 +9,4 @@ coverage
 .env
 .env.*
 !.env.example
-depocalypse-report
 test/fixtures/**/node_modules

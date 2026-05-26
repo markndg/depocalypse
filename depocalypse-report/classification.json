@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "rawScore": 57.99,
+  "roundedScore": 58,
+  "classification": {
+    "score": 58,
+    "title": "New Build, Old Grief",
+    "subtitle": "The house arrived furnished",
+    "description": "New build, old grief.",
+    "rarity": "grim",
+    "emoji": "🏚",
+    "palette": "folk",
+    "certificate": "18",
+    "badgeSlug": "score-058-new-build-old-grief"
+  },
+  "nextBetterClassification": {
+    "score": 57,
+    "title": "Hospital Blackout",
+    "subtitle": "Something present",
+    "description": "Hospital, blackout, something present.",
+    "rarity": "grim",
+    "emoji": "🏥",
+    "palette": "folk",
+    "certificate": "18",
+    "badgeSlug": "score-057-hospital-blackout"
+  },
+  "nextWorseClassification": {
+    "score": 59,
+    "title": "Structural Decay",
+    "subtitle": "Memory loss in the walls",
+    "description": "Memory loss, structural decay.",
+    "rarity": "grim",
+    "emoji": "🪟",
+    "palette": "folk",
+    "certificate": "18",
+    "badgeSlug": "score-059-structural-decay"
+  },
+  "distanceToCornettoTier": 58,
+  "isCornettoTier": false,
+  "isPerfectCornetto": false,
+  "scoreConfidence": "high",
+  "floorApplied": false
+}

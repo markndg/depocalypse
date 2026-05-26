@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120" role="img" aria-label="Depocalypse classification 14/100 — Mostly Mushrooms">
+  <title>Depocalypse classification 14/100 — Mostly Mushrooms</title>
+  <desc>Mostly mushrooms, slightly cursed.</desc>
+<defs>
+
+<filter id="r24ebe3-grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="12"/>
+  <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.2 0"/>
+</filter>
+
+<pattern id="r24ebe3-vhs" patternUnits="userSpaceOnUse" width="600" height="14">
+  <rect width="600" height="14" fill="transparent"/>
+  <rect x="20" y="2" width="220" height="1" fill="rgba(154,166,255,0.08)"/>
+  <rect x="280" y="6" width="180" height="1" fill="rgba(154,166,255,0.08)"/>
+  <rect x="80" y="10" width="120" height="1" fill="rgba(154,166,255,0.08)"/>
+</pattern>
+</defs>
+  <rect x="0" y="0" width="420" height="120" fill="#0c0a18"/>
+  <rect x="0" y="0" width="420" height="120" fill="url(#r24ebe3-vhs)"/>
+
+  <!-- Tape spine -->
+  <rect x="14" y="14" width="392" height="92" rx="3" fill="rgba(0,0,0,0.55)" stroke="#9aa6ff" stroke-width="1"/>
+  <rect x="14" y="14" width="392" height="14" fill="#9aa6ff" opacity="0.6"/>
+  <text x="22" y="24" fill="#0c0a18" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="11" letter-spacing="0.3em">DEPOCALYPSE · VHS</text>
+
+  <g>
+  <text x="24" y="42" fill="#dad6f0" font-family="'Helvetica Neue','Arial Black','Impact',sans-serif" font-weight="900" font-size="24" letter-spacing="0.02em"><tspan x="24" dy="0">MOSTLY</tspan><tspan x="24" dy="24">MUSHROOMS</tspan></text>
+  <text x="24" y="78" fill="#4a3a7a" font-family="ui-monospace, Menlo, monospace" font-size="9" letter-spacing="0.16em">SLIGHTLY CURSED</text>
+</g>
+  <g transform="translate(24,84) rotate(-2 65 11)">
+  <rect x="0" y="0" width="130" height="22" fill="none" stroke="#9aa6ff" stroke-width="2.5" rx="4" opacity="0.95"/>
+  <text x="65" y="12" text-anchor="middle" dominant-baseline="middle" fill="#9aa6ff" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="13.64" letter-spacing="0.12em">UNSETTLED</text>
+</g>
+
+  <g transform="translate(310,0)">
+  <text x="50" y="56" text-anchor="middle" fill="#9aa6ff" font-family="ui-monospace, Menlo, Consolas, monospace" font-weight="700" font-size="44" letter-spacing="0.04em">014</text>
+  <text x="50" y="74" text-anchor="middle" fill="#4a3a7a" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" letter-spacing="0.3em">/ 100</text>
+  <g class="bbfc">
+  <rect x="41" y="87" width="18" height="18" rx="4" fill="#9aa6ff" stroke="#dad6f0" stroke-width="2"/>
+  <text x="50" y="97.44" text-anchor="middle" dominant-baseline="middle" fill="#100404" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-weight="700" font-size="8.3" letter-spacing="0.04em">12</text>
+</g>
+</g>
+  <g opacity="0.5">
+    <g transform="translate(254,32) scale(0.875)">
+  <path d="M30 8 L34 8 L36 50 L28 50 Z" fill="#0c0a18"/>
+  <path d="M20 22 Q28 18 34 22 Q40 18 48 22 Q42 28 32 28 Q22 28 20 22 Z" fill="#ff9bd4" stroke="#0c0a18" stroke-width="1"/>
+  <circle cx="38" cy="20" r="1.5" fill="#0c0a18"/>
+</g>
+  </g>
+  <rect x="0" y="0" width="420" height="120" filter="url(#r24ebe3-grain)" opacity="0.19"/>
+  <text x="24" y="114" fill="#4a3a7a" font-family="ui-monospace, Menlo, monospace" font-size="8" letter-spacing="0.22em">DEPOCALYPSE · LOWER IS BETTER</text>
+
+</svg>

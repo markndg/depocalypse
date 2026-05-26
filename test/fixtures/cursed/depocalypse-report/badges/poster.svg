@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Depocalypse classification 14 — Mostly Mushrooms">
+  <title>Depocalypse classification 14 — Mostly Mushrooms</title>
+  <desc>Mostly Mushrooms — Slightly cursed. Mostly mushrooms, slightly cursed.</desc>
+  <defs>
+    
+    <filter id="b14-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.740" numOctaves="2" seed="28" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.177 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="b14-emboss">
+      <feGaussianBlur stdDeviation="0.6"/>
+    </filter>
+    
+    <linearGradient id="b14-bgshade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#090c16" stop-opacity="1"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="b14-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="b14-scanlines" patternUnits="userSpaceOnUse" width="3" height="3">
+      <rect width="3" height="3" fill="transparent"/>
+      <rect width="3" height="1" fill="#000" fill-opacity="0.35"/>
+    </pattern>
+    <pattern id="b14-halftone" patternUnits="userSpaceOnUse" width="6" height="6">
+      <circle cx="3" cy="3" r="1.1" fill="#ff6ac0" fill-opacity="0.18"/>
+    </pattern>
+    <pattern id="b14-rust" patternUnits="userSpaceOnUse" width="40" height="40">
+      <circle cx="6" cy="9" r="2" fill="#7a3a10" fill-opacity="0.55"/>
+      <circle cx="22" cy="30" r="3" fill="#5a2a08" fill-opacity="0.55"/>
+      <circle cx="33" cy="14" r="1.5" fill="#a85a2a" fill-opacity="0.4"/>
+      <circle cx="14" cy="22" r="1" fill="#3a1a08" fill-opacity="0.5"/>
+    </pattern>
+    <pattern id="b14-tape" patternUnits="userSpaceOnUse" width="80" height="80" patternTransform="rotate(-12)">
+      <rect width="80" height="80" fill="#182333"/>
+      <rect x="0" y="0" width="40" height="80" fill="#0a0a0a"/>
+    </pattern>
+    <pattern id="b14-parchment" patternUnits="userSpaceOnUse" width="80" height="80">
+      <rect width="80" height="80" fill="#182333"/>
+      <path d="M0 20 Q20 22 40 18 T80 22" stroke="#8a6a3a" stroke-opacity="0.18" fill="none" stroke-width="0.6"/>
+      <path d="M0 55 Q25 50 50 60 T80 55" stroke="#8a6a3a" stroke-opacity="0.14" fill="none" stroke-width="0.4"/>
+    </pattern>
+    <radialGradient id="b14-glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#ff6ac0" stop-opacity="0.6"/>
+      <stop offset="0.6" stop-color="#ff6ac0" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ff6ac0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b14-vignette" cx="50%" cy="50%" r="75%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.55"/>
+    </radialGradient>
+    <clipPath id="b14-clip"><rect width="1200" height="300" rx="14" ry="14"/></clipPath>
+  </defs>
+  <g>
+    
+    <g clip-path="url(#b14-clip)">
+      <rect width="1200" height="300" fill="url(#b14-bgshade)"/>
+      <!-- Art panel -->
+      <g>
+        <rect width="380" height="300" fill="#182333"/>
+        <rect width="380" height="300" fill="url(#b14-scanlines)" opacity="0.12"/>
+        
+    <g>
+      <rect x="0" y="0" width="380" height="300" fill="#090c16"/>
+      <rect x="18" y="18" width="344" height="264" fill="#182333" rx="4" ry="4"/>
+      <rect x="18" y="18" width="344" height="40" fill="#ff6ac0"/>
+      <text x="32" y="44" font-family="ui-monospace,Menlo,monospace" font-size="13" letter-spacing="0.35em" fill="#0a0a0a">RENTAL · BE KIND, REWIND</text>
+      <g transform="translate(110 80)">
+    <g>
+      <ellipse cx="80" cy="60" rx="26" ry="30" fill="#182333" stroke="#ff6ac0" stroke-width="2"/>
+      <circle cx="70" cy="58" r="3" fill="#f3d765"/>
+      <circle cx="90" cy="58" r="3" fill="#f3d765"/>
+      <path d="M72 74 Q80 80 88 74" stroke="#f0e8ff" fill="none"/>
+      <path d="M58 92 L102 92 L94 150 L66 150 Z" fill="#182333" stroke="#ff6ac0" stroke-width="2"/>
+      <line x1="80" y1="92" x2="80" y2="150" stroke="#ff6ac0" opacity="0.4"/>
+    </g></g>
+      <g font-family="ui-monospace,Menlo,monospace" font-size="11" fill="#5a6a8a">
+        <text x="34" y="240">RETURN BY: 15 OCT 1992</text>
+        <text x="34" y="258">SHELF: G-042</text>
+        <text x="34" y="276">NIGHT: 1 · LATE: 50p</text>
+      </g>
+    </g>
+        <rect width="380" height="300" fill="url(#b14-vignette)"/>
+        
+    <g transform="translate(24 24) rotate(-2)">
+      <rect x="0" y="0" width="240" height="38" fill="none" stroke="#ffb46a" stroke-width="2.5" stroke-opacity="0.85"/>
+      <rect x="3" y="3" width="234" height="32" fill="none" stroke="#ffb46a" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="120" y="25" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="18" letter-spacing="0.25em" fill="#ffb46a" fill-opacity="0.9">PARENTAL</text>
+    </g>
+      </g>
+      
+    <g transform="translate(380 0)">
+      
+      <text x="34" y="56" font-family="ui-monospace,'Courier New',Menlo,monospace" font-size="12" letter-spacing="0.42em" fill="#ff6ac0">DEPOCALYPSE · CLASSIFICATION 014</text>
+      <line x1="34" y1="68" x2="546" y2="68" stroke="#ff6ac0" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="34" y="138" font-family="Georgia,'Times New Roman',serif" font-size="54" font-weight="700" fill="#f0e8ff" letter-spacing="0.02em">MOSTLY MUSHROOMS</text>
+      <text x="34" y="166" font-family="ui-sans-serif,system-ui,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f3d765" letter-spacing="0.18em">SLIGHTLY CURSED</text>
+      <text x="34" y="172" font-family="Georgia,'Times New Roman',serif" font-size="14" fill="#5a6a8a" letter-spacing="0.01em">
+        <tspan x="34" dy="0">Mostly mushrooms, slightly cursed.</tspan>
+      </text>
+    </g>
+      
+    <g transform="translate(960 0)">
+      <rect width="240" height="300" fill="#182333"/>
+      <rect width="240" height="300" fill="url(#b14-halftone)" opacity="0.6"/>
+      <rect width="240" height="300" fill="url(#b14-vignette)"/>
+      <rect x="0" y="0" width="6" height="300" fill="#ff6ac0"/>
+      <text x="120" y="56" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="11" letter-spacing="0.45em" fill="#ff6ac0">SCORE</text>
+      <text x="120" y="172" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="148" font-weight="700" fill="#f0e8ff" letter-spacing="-0.02em">14</text>
+      <text x="120" y="200" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="0.4em" fill="#5a6a8a">/ 100 · LOWER BETTER</text>
+      
+    <g transform="translate(75 221)">
+      <rect width="90" height="26" fill="#ff6ac0" rx="3" ry="3"/>
+      <text x="45" y="18" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="15" letter-spacing="0.3em" fill="#0a0a0a">12</text>
+    </g>
+    <text x="120" y="262" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="9" letter-spacing="0.3em" fill="#5a6a8a">MILD</text>
+      <text x="120" y="286" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10" letter-spacing="0.35em" fill="#5a6a8a">DEPOCALYPSE · LOWER IS BETTER</text>
+    </g>
+      
+      <rect width="1200" height="300" fill="url(#b14-glass)" pointer-events="none"/>
+    </g>
+    <rect width="1200" height="300" rx="14" ry="14" fill="none" stroke="#ff6ac0" stroke-opacity="0.35" stroke-width="2"/>
+    <!-- Grain layer kept outside the main clip for crispness on text. -->
+    <rect width="1200" height="300" rx="14" ry="14" fill="#000" filter="url(#b14-grain)" pointer-events="none"/>
+    
+  </g>
+</svg>

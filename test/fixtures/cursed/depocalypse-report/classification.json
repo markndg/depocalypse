@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "rawScore": 14.36,
+  "roundedScore": 14,
+  "classification": {
+    "score": 14,
+    "title": "Mostly Mushrooms",
+    "subtitle": "Slightly cursed",
+    "description": "Mostly mushrooms, slightly cursed.",
+    "rarity": "mild",
+    "emoji": "🍄",
+    "palette": "village",
+    "certificate": "12",
+    "badgeSlug": "score-014-mostly-mushrooms"
+  },
+  "nextBetterClassification": {
+    "score": 13,
+    "title": "Pregnant With Regrets",
+    "subtitle": "All of them minor",
+    "description": "Pregnant with regrets, all of them minor.",
+    "rarity": "mild",
+    "emoji": "🪞",
+    "palette": "village",
+    "certificate": "12",
+    "badgeSlug": "score-013-pregnant-with-regrets"
+  },
+  "nextWorseClassification": {
+    "score": 15,
+    "title": "Tidy Until It Isn't",
+    "subtitle": "Hammer in the boot",
+    "description": "Tidy until it isn't.",
+    "rarity": "mild",
+    "emoji": "🔨",
+    "palette": "village",
+    "certificate": "12",
+    "badgeSlug": "score-015-tidy-until-it-isnt"
+  },
+  "distanceToCornettoTier": 14,
+  "isCornettoTier": false,
+  "isPerfectCornetto": false,
+  "scoreConfidence": "high",
+  "floorApplied": false
+}
