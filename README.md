@@ -125,13 +125,14 @@ npx depocalypse badges --readme
 
 Pick whichever fits your supply chain situation:
 
-| Score | Film | Badge family |
-|------:|------|--------------|
+| Score | Classification | Badge family |
+|------:|----------------|--------------|
 | 0 | **Cornetto Clean** | Green CRT survival note · `CORNETTO CLEAN` |
 | 1 | **Greater Good** | Police evidence label · `PARISH WATCH` |
 | 2 | **Last Orders** | Pub neon sign · `LAST ORDERS` |
 | 31 | **Infection Detected** | Yellow/black hazard label · `QUARANTINE` |
-| 51 | **You Opened It** | Studio horror card · puzzle-box motif |
+| 33 | **Hunted** | Military ration card · wolf silhouette |
+| 51 | **You Opened It** | Crimson studio horror card · puzzle-box motif |
 | 61 | **Strange Rituals** | Folk parchment parish notice |
 | 71 | **Seen Things** | Deep-space corruption · gravity ring |
 | 81 | **Too Deep** | Cave headlamp survey strip |
@@ -163,16 +164,16 @@ For collector posts and screenshots, the 1200×300 poster lives at `depocalypse-
 ```
 ══ FEATURE PRESENTATION ════════════════════════════════════════════════════
 
-                              🕯  SAINT MAUD
-                       — Devout, alarming, in a nice flat. —
+                          🕯  DEVOUT, ALARMING
+                              — Lovely flat though —
 
   16/100   (raw 16.4, lower is better)
   [████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 16%
 
 ══ COLLECTIBLE CLASSIFICATION ══════════════════════════════════════════════
-  Current         16 — Saint Maud [mild]
-  Next better     15 — Kill List
-  Next worse      17 — Censor
+  Current         16 — Devout, Alarming [mild]
+  Next better     15 — Tidy Until It Isn't
+  Next worse      17 — Stamped, Classified
   Distance to Cornetto 16 points of regret
   Every dependency removed is one step closer to the Cornetto.
 
@@ -191,8 +192,8 @@ For collector posts and screenshots, the 1200×300 poster lives at `depocalypse-
 Achieve a perfect run and you unlock the gold standard:
 
 ```
-                          🍦  SHAUN OF THE DEAD
-              — The gold standard. Clean, funny, and somehow still alive. —
+                           🍦  CORNETTO CLEAN
+                            — The gold standard —
                               0/100   (raw 0.0)
                        Certificate: U
                 Recommended audience: General release.
@@ -211,7 +212,7 @@ depocalypse-report/
 ├── horror-badge.svg                            # legacy alias for older READMEs
 └── badges/
     ├── main.svg                                # always points at the current score
-    └── score-016-saint-maud.svg                # the collectible for THIS scan
+    └── score-016-devout-alarming.svg           # the collectible for THIS scan
 ```
 
 Embed the current one in your README:
@@ -223,7 +224,7 @@ Embed the current one in your README:
 Or commit a specific collectible to brag (or warn) for posterity:
 
 ```markdown
-![Saint Maud, by depocalypse](depocalypse-report/badges/score-016-saint-maud.svg)
+![Devout, Alarming, by depocalypse](depocalypse-report/badges/score-016-devout-alarming.svg)
 ```
 
 Each badge is a **1200×300 collectible horror poster** generated as pure, self-contained SVG. No external assets, no fonts. Bespoke visual themes per landmark film, with score-driven palette rotation, distress, and pattern density between them:
@@ -307,9 +308,9 @@ These are **elite clean-code badges**. They are not given out lightly — a typi
 
 | Score | Classification | Rarity |
 |------:|----------------|--------|
-| **0** | 🍦 **Cornetto Clean** — *The gold standard. Clean, funny, and somehow still alive.* | legendary-clean |
-| **1** | 🚓 **Greater Good** — *For the greater good. Very tidy. Slightly intense.* | legendary-clean |
-| **2** | 🍺 **Last Orders** — *Almost perfect, though something feels quietly replaced.* | legendary-clean |
+| **0** | 🍦 **Cornetto Clean** — *The gold standard.* | legendary-clean |
+| **1** | 🚓 **Greater Good** — *Parish watch. Very tidy. Slightly intense.* | legendary-clean |
+| **2** | 🍺 **Last Orders** — *Quietly replaced. Almost perfect, but something is off.* | legendary-clean |
 
 To earn **0**, a project must have ≤10 unique packages, no duplicates, no install scripts, no suspicious names, no exotic sources, no deprecated heuristic matches, depth ≤5, and more. See `computeScore` in `src/scoring/score.ts`.
 
@@ -317,12 +318,12 @@ To earn **0**, a project must have ≤10 unique packages, no duplicates, no inst
 
 | Rarity | Score range | Examples |
 |--------|-------------|----------|
-| clean | 3–10 | Attack the Block, Ghostwatch, The Others |
-| mild | 11–25 | Inside No. 9, Kill List, Saint Maud |
-| unsettling | 26–45 | Infection Detected, Hunted, Camping Trip Ill-Advised |
-| grim | 46–65 | You Opened It, Strange Rituals, Killer Dress |
-| cursed | 66–90 | Seen Things, Northern Aftermath, Bureaucratic Dystopia |
-| catastrophic | 91–100 | Allegorical Rabbits, Civil Defence Leaflet 4, No Recovery Plan |
+| clean | 3–10 | Allow It, Live Broadcast '92, Monochrome Calm |
+| mild | 11–25 | Tidy Until It Isn't, Devout, Alarming, Stamped, Classified |
+| unsettling | 26–45 | Infection Detected, Hunted, Festive Musical Zombies |
+| grim | 46–65 | Killer Dress, You Opened It, Strange Rituals |
+| cursed | 66–90 | Seen Things, Hilltop Haunting, Bureaucratic Dystopia |
+| catastrophic | 91–100 | Farm Safety Notice, No Recovery Plan |
 
 ### Hidden tier (>100 raw)
 
@@ -337,9 +338,9 @@ Every report run writes `depocalypse-report/classification.json`:
   "schemaVersion": 2,
   "rawScore": 16.4,
   "roundedScore": 16,
-  "classification": { "score": 16, "title": "Saint Maud", "rarity": "mild", ... },
-  "nextBetterClassification": { "score": 15, "title": "Kill List", ... },
-  "nextWorseClassification": { "score": 17, "title": "Censor", ... },
+  "classification": { "score": 16, "title": "Devout, Alarming", "rarity": "mild", ... },
+  "nextBetterClassification": { "score": 15, "title": "Tidy Until It Isn't", ... },
+  "nextWorseClassification": { "score": 17, "title": "Stamped, Classified", ... },
   "distanceToCornettoTier": 16,
   "isCornettoTier": false,
   "isPerfectCornetto": false
@@ -395,7 +396,7 @@ npx depocalypse scan --json --no-fun > depocalypse.json
 - Precomputed “why” paths for hot transitive packages
 - Developer chastisement & remediation
 
-The whole thing has a CRT scanline + grain overlay, with theme variants for VHS, Hammer Horror, BBC public-information film, and folk-horror parish. No build step required to open the report.
+The whole thing has a CRT scanline + grain overlay, with theme variants for VHS rental, crimson studio horror, civil-defence public-information, and folk-horror parish. No build step required to open the report.
 
 ---
 

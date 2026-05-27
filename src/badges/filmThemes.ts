@@ -33,7 +33,7 @@ export type VisualThemeId =
   | "pub-sign-neon"
   | "vhs-rental-sticker"
   | "bbfc-certificate"
-  | "hammer-poster"
+  | "crimson-poster"
   | "folk-parchment"
   | "infection-warning"
   | "cosmic-void"

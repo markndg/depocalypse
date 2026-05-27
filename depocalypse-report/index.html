@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="terminal">
+<html lang="en" data-theme="slasher">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -8,37 +8,37 @@
 *, *::before, *::after { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body {
-  background: #06140a;
-  color: #9bff8d;
-  font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace;
+  background: #0c0303;
+  color: #fff0ec;
+  font-family: 'Inter', system-ui, sans-serif;
   line-height: 1.5;
   min-height: 100vh;
   padding: 32px 24px 64px;
 }
 h1, h2, h3 {
-  font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace;
-  color: #9bff8d;
+  font-family: 'Cinzel', 'Times New Roman', serif;
+  color: #ff2d2d;
   margin: 0 0 12px;
 }
 h1 { font-size: 48px; letter-spacing: 0.08em; }
 h2 { font-size: 22px; margin-top: 0; letter-spacing: 0.04em; }
-a { color: #9bff8d; }
-code { font-family: 'Menlo', 'Consolas', monospace; background: rgba(255,255,255,0.06); padding: 1px 6px; border-radius: 4px; color: #9bff8d; }
-.muted { color: #3f7a3a; }
+a { color: #ff2d2d; }
+code { font-family: 'Menlo', 'Consolas', monospace; background: rgba(255,255,255,0.06); padding: 1px 6px; border-radius: 4px; color: #fff0ec; }
+.muted { color: #a06262; }
 .small { font-size: 13px; }
 .hero { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 32px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 18px; }
-.logo { font-size: 56px; color: #ff5f5f; line-height: 1; }
-.tagline { color: #3f7a3a; margin: 4px 0 0; letter-spacing: 0.04em; }
+.logo { font-size: 56px; color: #ffd24a; line-height: 1; }
+.tagline { color: #a06262; margin: 4px 0 0; letter-spacing: 0.04em; }
 .meta { display: grid; grid-template-columns: auto auto; gap: 6px 16px; font-size: 13px; }
-.meta .mlabel { color: #3f7a3a; margin-right: 8px; }
-.meta .mvalue { color: #9bff8d; }
+.meta .mlabel { color: #a06262; margin-right: 8px; }
+.meta .mvalue { color: #fff0ec; }
 .meta > div { display: contents; }
-/* ----- Cinematic title card (Hammer Horror / VHS rental sleeve) ----- */
+/* ----- Cinematic title card (crimson-gothic studio / VHS rental sleeve) ----- */
 .title-card {
   position: relative;
-  background: #08200d;
-  border: 1px solid #3f7a3a;
+  background: #1c0707;
+  border: 1px solid #a06262;
   padding: 0;
   border-radius: 14px;
   margin-bottom: 28px;
@@ -62,13 +62,13 @@ code { font-family: 'Menlo', 'Consolas', monospace; background: rgba(255,255,255
   background: rgba(0,0,0,0.45);
   border-bottom: 1px solid rgba(255,255,255,0.08);
   font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
-  color: #3f7a3a;
+  color: #a06262;
 }
 .cert-rating {
   display: inline-block;
   background: #ffd24a;
   color: #100404;
-  font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace;
+  font-family: 'Cinzel', 'Times New Roman', serif;
   font-weight: 700;
   font-size: 22px;
   padding: 2px 12px;
@@ -79,34 +79,34 @@ code { font-family: 'Menlo', 'Consolas', monospace; background: rgba(255,255,255
 .cert-meta { flex: 1; }
 .film-title { display: flex; align-items: center; gap: 22px; padding: 36px 28px 18px; }
 .film-emoji { font-size: 88px; line-height: 1; filter: drop-shadow(0 0 12px rgba(255,45,45,0.4)); }
-.film-level { color: #3f7a3a; font-size: 11px; letter-spacing: 0.3em; }
-.film-name { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 56px; color: #ff5f5f; line-height: 1.05; margin: 6px 0 8px; letter-spacing: 0.04em; text-shadow: 0 0 18px rgba(255,45,45,0.35); }
-.film-desc { color: #9bff8d; opacity: 0.92; font-style: italic; }
-.secretmark { margin-top: 10px; display: inline-block; padding: 4px 10px; border: 1px dashed #ff5f5f; color: #ff5f5f; font-size: 11px; letter-spacing: 0.25em; }
+.film-level { color: #a06262; font-size: 11px; letter-spacing: 0.3em; }
+.film-name { font-family: 'Cinzel', 'Times New Roman', serif; font-size: 56px; color: #ffd24a; line-height: 1.05; margin: 6px 0 8px; letter-spacing: 0.04em; text-shadow: 0 0 18px rgba(255,45,45,0.35); }
+.film-desc { color: #fff0ec; opacity: 0.92; font-style: italic; }
+.secretmark { margin-top: 10px; display: inline-block; padding: 4px 10px; border: 1px dashed #ffd24a; color: #ffd24a; font-size: 11px; letter-spacing: 0.25em; }
 .film-score { padding: 8px 28px 28px; }
 .gauge-bg { width: 100%; height: 18px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; margin-bottom: 10px; border: 1px solid rgba(255,255,255,0.08); }
-.gauge-fill { height: 100%; background: linear-gradient(90deg,#1e4a1e,#9bff8d,#ff5f5f); }
-.gauge-number { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 56px; color: #ff5f5f; line-height: 1; }
-.gauge-number .of { font-size: 22px; color: #3f7a3a; }
-.gauge-number .raw { font-size: 13px; color: #3f7a3a; letter-spacing: 0.1em; margin-left: 8px; font-family: 'Menlo', monospace; }
-.gauge-threshold { color: #3f7a3a; margin-top: 4px; font-size: 13px; }
+.gauge-fill { height: 100%; background: linear-gradient(90deg,#3a0606,#ff2d2d,#ffd24a); }
+.gauge-number { font-family: 'Cinzel', 'Times New Roman', serif; font-size: 56px; color: #ffd24a; line-height: 1; }
+.gauge-number .of { font-size: 22px; color: #a06262; }
+.gauge-number .raw { font-size: 13px; color: #a06262; letter-spacing: 0.1em; margin-left: 8px; font-family: 'Menlo', monospace; }
+.gauge-threshold { color: #a06262; margin-top: 4px; font-size: 13px; }
 .gauge-threshold .ok { color: #6cffa0; }
-.gauge-threshold .fail { color: #ff5f5f; }
+.gauge-threshold .fail { color: #ffd24a; }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; margin-bottom: 28px; }
-.card { background: #08200d; border: 1px solid rgba(255,255,255,0.06); padding: 14px 16px; border-radius: 10px; }
-.cardlabel { font-size: 11px; letter-spacing: 0.15em; color: #3f7a3a; text-transform: uppercase; }
-.cardvalue { font-size: 22px; color: #9bff8d; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; margin-top: 4px; }
-.block { background: #08200d; border: 1px solid rgba(255,255,255,0.06); padding: 22px 24px; border-radius: 12px; margin-bottom: 22px; }
-.vhs.block { background: linear-gradient(180deg, #08200d 0%, rgba(0,0,0,0.4) 100%); border: 1px solid rgba(255,255,255,0.08); }
+.card { background: #1c0707; border: 1px solid rgba(255,255,255,0.06); padding: 14px 16px; border-radius: 10px; }
+.cardlabel { font-size: 11px; letter-spacing: 0.15em; color: #a06262; text-transform: uppercase; }
+.cardvalue { font-size: 22px; color: #ff2d2d; font-family: 'Cinzel', 'Times New Roman', serif; margin-top: 4px; }
+.block { background: #1c0707; border: 1px solid rgba(255,255,255,0.06); padding: 22px 24px; border-radius: 12px; margin-bottom: 22px; }
+.vhs.block { background: linear-gradient(180deg, #1c0707 0%, rgba(0,0,0,0.4) 100%); border: 1px solid rgba(255,255,255,0.08); }
 .vhsgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
-.vhsstat { background: rgba(0,0,0,0.35); border-left: 3px solid #ff5f5f; padding: 10px 14px; border-radius: 4px; }
-.vhslabel { font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #3f7a3a; }
-.vhsvalue { color: #9bff8d; margin-top: 4px; font-size: 14px; }
+.vhsstat { background: rgba(0,0,0,0.35); border-left: 3px solid #ffd24a; padding: 10px 14px; border-radius: 4px; }
+.vhslabel { font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #a06262; }
+.vhsvalue { color: #fff0ec; margin-top: 4px; font-size: 14px; }
 .prophecies { display: grid; gap: 10px; }
 .prophecy { background: rgba(255,255,255,0.03); border: 1px dashed rgba(255,255,255,0.1); padding: 10px 14px; border-radius: 6px; }
-.prophecy .plabel { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; color: #9bff8d; font-size: 14px; letter-spacing: 0.1em; }
-.prophecy .pvalue { color: #9bff8d; opacity: 0.9; margin-top: 4px; font-size: 14px; }
-.scanner { border-left: 3px solid #9bff8d; }
+.prophecy .plabel { font-family: 'Cinzel', 'Times New Roman', serif; color: #ff2d2d; font-size: 14px; letter-spacing: 0.1em; }
+.prophecy .pvalue { color: #fff0ec; opacity: 0.9; margin-top: 4px; font-size: 14px; }
+.scanner { border-left: 3px solid #ff2d2d; }
 .scanner-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px 24px; margin-bottom: 12px; }
 .feat-row { margin: 12px 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .feat { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; background: rgba(255,255,255,0.08); }
@@ -114,129 +114,129 @@ code { font-family: 'Menlo', 'Consolas', monospace; background: rgba(255,255,255
 .missing-signals { margin: 8px 0 0; padding-left: 20px; font-size: 13px; }
 .conf-high { color: #7dffb0; }
 .conf-medium { color: #ffd24a; }
-.conf-low { color: #ff5f5f; }
+.conf-low { color: #ffd24a; }
 .eco-detected { margin: 8px 0; font-size: 13px; }
-.collectible { background: linear-gradient(180deg, #08200d 0%, rgba(0,0,0,0.5) 100%); }
+.collectible { background: linear-gradient(180deg, #1c0707 0%, rgba(0,0,0,0.5) 100%); }
 .collect-row { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 16px; margin: 16px 0 12px; align-items: stretch; }
 .collect-card { border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 18px 14px; text-align: center; background: rgba(0,0,0,0.3); display: flex; flex-direction: column; justify-content: center; gap: 4px; }
-.collect-card.current { border: 2px solid #ff5f5f; background: rgba(0,0,0,0.55); box-shadow: 0 0 28px rgba(255,45,45,0.25); }
+.collect-card.current { border: 2px solid #ffd24a; background: rgba(0,0,0,0.55); box-shadow: 0 0 28px rgba(255,45,45,0.25); }
 .collect-card.legendary-clean { border-color: #ffd24a; }
 .collect-card.current.legendary-clean { box-shadow: 0 0 32px rgba(255,210,74,0.45); }
-.collect-card.locked { color: #3f7a3a; font-style: italic; }
-.collect-card-arrow { font-size: 10px; letter-spacing: 0.22em; color: #3f7a3a; text-transform: uppercase; }
-.collect-card-score { font-family: 'Menlo', monospace; font-size: 36px; color: #9bff8d; }
+.collect-card.locked { color: #a06262; font-style: italic; }
+.collect-card-arrow { font-size: 10px; letter-spacing: 0.22em; color: #a06262; text-transform: uppercase; }
+.collect-card-score { font-family: 'Menlo', monospace; font-size: 36px; color: #ff2d2d; }
 .collect-card-score.small { font-size: 22px; }
 .collect-badge-emoji { font-size: 48px; line-height: 1; }
 .collect-badge-emoji.small { font-size: 30px; }
-.collect-card-title { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 18px; color: #ff5f5f; }
-.collect-card-title.small { font-size: 14px; color: #9bff8d; }
-.collect-card-sub { color: #3f7a3a; font-size: 12px; }
-.collect-card-rarity { font-size: 10px; letter-spacing: 0.2em; color: #3f7a3a; text-transform: uppercase; }
-.collect-locked { color: #3f7a3a; padding: 12px; font-size: 13px; }
-.collect-distance { color: #9bff8d; margin: 6px 0; }
+.collect-card-title { font-family: 'Cinzel', 'Times New Roman', serif; font-size: 18px; color: #ffd24a; }
+.collect-card-title.small { font-size: 14px; color: #fff0ec; }
+.collect-card-sub { color: #a06262; font-size: 12px; }
+.collect-card-rarity { font-size: 10px; letter-spacing: 0.2em; color: #a06262; text-transform: uppercase; }
+.collect-locked { color: #a06262; padding: 12px; font-size: 13px; }
+.collect-distance { color: #fff0ec; margin: 6px 0; }
 .collect-distance .ok { color: #6cffa0; }
 .badge-showcase { display: flex; flex-direction: column; gap: 14px; margin: 18px 0 12px; }
-.badge-label { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: #9bff8d; margin-bottom: 6px; }
+.badge-label { font-family: 'Cinzel', 'Times New Roman', serif; font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: #ff2d2d; margin-bottom: 6px; }
 .badge-frame { display: inline-block; background: #000; border-radius: 8px; overflow: hidden; max-width: 460px; box-shadow: 0 6px 20px rgba(0,0,0,0.45); }
 .badge-frame img { display: block; width: 100%; height: auto; }
 .badge-frame.poster { max-width: 100%; margin-top: 8px; }
 .badge-copy { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
-.badge-copy code { background: rgba(0,0,0,0.55); padding: 6px 10px; border-radius: 4px; font-family: ui-monospace, Menlo, monospace; font-size: 11px; color: #9bff8d; border: 1px solid rgba(255,255,255,0.08); }
-.badge-copy-btn { background: #ff5f5f; color: #100404; border: none; padding: 6px 14px; border-radius: 4px; cursor: pointer; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; }
-.badge-copy-btn:hover { background: #9bff8d; }
+.badge-copy code { background: rgba(0,0,0,0.55); padding: 6px 10px; border-radius: 4px; font-family: ui-monospace, Menlo, monospace; font-size: 11px; color: #fff0ec; border: 1px solid rgba(255,255,255,0.08); }
+.badge-copy-btn { background: #ffd24a; color: #100404; border: none; padding: 6px 14px; border-radius: 4px; cursor: pointer; font-family: 'Cinzel', 'Times New Roman', serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; }
+.badge-copy-btn:hover { background: #ff2d2d; }
 .badge-poster { background: rgba(0,0,0,0.2); padding: 10px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.08); }
-.badge-poster summary { cursor: pointer; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; letter-spacing: 0.22em; text-transform: uppercase; font-size: 12px; color: #3f7a3a; }
-.badge-poster[open] summary { color: #9bff8d; margin-bottom: 6px; }
-.collect-motto { color: #3f7a3a; text-align: center; margin: 4px 0 0; }
-.chastise .headline { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 20px; color: #ff5f5f; margin: 0 0 12px; }
+.badge-poster summary { cursor: pointer; font-family: 'Cinzel', 'Times New Roman', serif; letter-spacing: 0.22em; text-transform: uppercase; font-size: 12px; color: #a06262; }
+.badge-poster[open] summary { color: #ff2d2d; margin-bottom: 6px; }
+.collect-motto { color: #a06262; text-align: center; margin: 4px 0 0; }
+.chastise .headline { font-family: 'Cinzel', 'Times New Roman', serif; font-size: 20px; color: #ffd24a; margin: 0 0 12px; }
 .chastise ul { padding-left: 18px; margin: 0; }
 .chastise li { margin: 4px 0; }
 table { width: 100%; border-collapse: collapse; font-size: 13px; }
-th { text-align: left; color: #3f7a3a; font-weight: 500; padding: 6px 8px; border-bottom: 1px solid rgba(255,255,255,0.1); letter-spacing: 0.1em; text-transform: uppercase; font-size: 11px; }
+th { text-align: left; color: #a06262; font-weight: 500; padding: 6px 8px; border-bottom: 1px solid rgba(255,255,255,0.1); letter-spacing: 0.1em; text-transform: uppercase; font-size: 11px; }
 td { padding: 6px 8px; border-bottom: 1px solid rgba(255,255,255,0.04); vertical-align: top; }
-td.name { color: #9bff8d; font-family: 'Menlo', monospace; }
+td.name { color: #ff2d2d; font-family: 'Menlo', monospace; }
 .factors { display: grid; gap: 10px; }
 .factor .frow { display: flex; justify-content: space-between; font-size: 14px; }
-.factor .flabel { color: #9bff8d; }
-.factor .fvalue { color: #3f7a3a; font-family: 'Menlo', monospace; }
+.factor .flabel { color: #fff0ec; }
+.factor .fvalue { color: #a06262; font-family: 'Menlo', monospace; }
 .factor .fbarbg { background: rgba(255,255,255,0.07); height: 8px; border-radius: 999px; overflow: hidden; margin-top: 4px; }
-.factor .fbar { height: 100%; background: linear-gradient(90deg,#1e4a1e,#9bff8d,#ff5f5f); }
+.factor .fbar { height: 100%; background: linear-gradient(90deg,#3a0606,#ff2d2d,#ffd24a); }
 .factor .fdetail { font-size: 12px; margin-top: 4px; }
 .licenses { display: grid; gap: 8px; }
 .licrow { display: grid; grid-template-columns: 140px 1fr 40px; align-items: center; gap: 10px; font-size: 13px; }
-.liclabel { color: #9bff8d; font-family: 'Menlo', monospace; }
+.liclabel { color: #fff0ec; font-family: 'Menlo', monospace; }
 .licbarbg { background: rgba(255,255,255,0.06); height: 10px; border-radius: 999px; overflow: hidden; }
-.licbar { height: 100%; background: #9bff8d; }
-.licnum { text-align: right; color: #3f7a3a; font-family: 'Menlo', monospace; }
+.licbar { height: 100%; background: #ff2d2d; }
+.licnum { text-align: right; color: #a06262; font-family: 'Menlo', monospace; }
 .whylist { display: grid; gap: 12px; }
 .whyitem { background: rgba(255,255,255,0.03); padding: 10px 12px; border-radius: 8px; }
-.whyname { color: #9bff8d; margin-bottom: 4px; font-family: 'Menlo', monospace; font-size: 13px; }
+.whyname { color: #fff0ec; margin-bottom: 4px; font-family: 'Menlo', monospace; font-size: 13px; }
 .whyitem code { display: block; margin-top: 4px; font-size: 12px; line-height: 1.6; white-space: pre-wrap; word-break: break-all; }
 #graph { font-family: 'Menlo', monospace; font-size: 13px; max-height: 540px; overflow: auto; padding: 8px 4px; }
 .tnode { padding: 2px 0; }
 .thead { cursor: pointer; display: flex; gap: 6px; align-items: center; user-select: none; }
-.thead:hover .tlabel { color: #ff5f5f; }
-.ttoggle { color: #3f7a3a; width: 14px; display: inline-block; }
-.tlabel { color: #9bff8d; }
-.kind-dev > .thead .tlabel { color: #3f7a3a; }
+.thead:hover .tlabel { color: #ffd24a; }
+.ttoggle { color: #a06262; width: 14px; display: inline-block; }
+.tlabel { color: #fff0ec; }
+.kind-dev > .thead .tlabel { color: #a06262; }
 .kind-optional > .thead .tlabel { font-style: italic; }
 .tchildren { padding-left: 18px; border-left: 1px solid rgba(255,255,255,0.06); margin-left: 6px; }
 .tchildren.collapsed { display: none; }
-.tmore { color: #3f7a3a; padding: 4px 0; }
+.tmore { color: #a06262; padding: 4px 0; }
 .remediation { padding-left: 18px; }
 .remediation li { margin: 6px 0; }
-footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; }
+footer { text-align: center; color: #a06262; margin-top: 32px; font-size: 13px; }
 /* Collectible badges earned */
 .achv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px; }
 .achv-card { background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
-.achv-card.earned { border-color: #ff5f5f; box-shadow: 0 0 24px rgba(255,45,45,0.18); }
+.achv-card.earned { border-color: #ffd24a; box-shadow: 0 0 24px rgba(255,45,45,0.18); }
 .achv-card.legendary { border-color: #ffd24a; box-shadow: 0 0 24px rgba(255,210,74,0.2); }
 .achv-card.locked { opacity: 0.55; }
 .achv-head { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
-.achv-title { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; color: #ff5f5f; font-size: 16px; }
-.achv-card.locked .achv-title { color: #3f7a3a; }
-.achv-rarity { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #3f7a3a; }
-.achv-reason { font-size: 13px; color: #9bff8d; opacity: 0.85; }
+.achv-title { font-family: 'Cinzel', 'Times New Roman', serif; color: #ffd24a; font-size: 16px; }
+.achv-card.locked .achv-title { color: #a06262; }
+.achv-rarity { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #a06262; }
+.achv-reason { font-size: 13px; color: #fff0ec; opacity: 0.85; }
 .achv-svg img { width: 100%; height: auto; border-radius: 6px; background: #000; display: block; }
-.achv-snippet { font-family: 'Menlo', monospace; font-size: 11px; color: #3f7a3a; background: rgba(255,255,255,0.04); border-radius: 4px; padding: 6px 8px; word-break: break-all; }
-.achv-section { font-size: 13px; letter-spacing: 0.22em; color: #3f7a3a; margin: 22px 0 10px; text-transform: uppercase; }
+.achv-snippet { font-family: 'Menlo', monospace; font-size: 11px; color: #a06262; background: rgba(255,255,255,0.04); border-radius: 4px; padding: 6px 8px; word-break: break-all; }
+.achv-section { font-size: 13px; letter-spacing: 0.22em; color: #a06262; margin: 22px 0 10px; text-transform: uppercase; }
 .achv-card.near-miss { border-color: rgba(255,210,74,0.35); background: rgba(40,30,4,0.45); opacity: 0.95; }
 .achv-card.near-miss .achv-title { color: #ffd24a; }
-.achv-card.locked .achv-title { color: #3f7a3a; }
+.achv-card.locked .achv-title { color: #a06262; }
 .achv-silhouette { aspect-ratio: 4 / 1; background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.3)); border: 1px dashed rgba(255,255,255,0.18); border-radius: 6px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
-.achv-silhouette-mark { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 36px; color: rgba(255,255,255,0.18); letter-spacing: 0.1em; }
-.achv-silhouette-label { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 11px; letter-spacing: 0.32em; color: #3f7a3a; }
+.achv-silhouette-mark { font-family: 'Cinzel', 'Times New Roman', serif; font-size: 36px; color: rgba(255,255,255,0.18); letter-spacing: 0.1em; }
+.achv-silhouette-label { font-family: 'Cinzel', 'Times New Roman', serif; font-size: 11px; letter-spacing: 0.32em; color: #a06262; }
 .achv-card.near-miss .achv-silhouette { border-color: rgba(255,210,74,0.4); }
 .achv-card.near-miss .achv-silhouette-mark { color: rgba(255,210,74,0.55); }
 .achv-card.near-miss .achv-silhouette-label { color: #ffd24a; }
 .achv-progress { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; font-size: 12px; }
-.achv-progress li { display: grid; grid-template-columns: 110px 1fr; gap: 8px; color: #9bff8d; }
-.achv-progress-label { color: #3f7a3a; letter-spacing: 0.16em; font-size: 10px; text-transform: uppercase; align-self: center; }
+.achv-progress li { display: grid; grid-template-columns: 110px 1fr; gap: 8px; color: #fff0ec; }
+.achv-progress-label { color: #a06262; letter-spacing: 0.16em; font-size: 10px; text-transform: uppercase; align-self: center; }
 .terse-list { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; }
-.terse-chip { font-family: 'Menlo', monospace; font-size: 11px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 2px 8px; color: #9bff8d; }
+.terse-chip { font-family: 'Menlo', monospace; font-size: 11px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 2px 8px; color: #fff0ec; }
 /* Archetype */
-.archetype { background: linear-gradient(135deg, #08200d 0%, rgba(0,0,0,0.5) 100%); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 22px 24px; margin-bottom: 22px; }
-.archetype-title { font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; color: #ff5f5f; font-size: 28px; letter-spacing: 0.04em; margin: 0 0 10px; }
-.archetype-section { color: #3f7a3a; font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; margin: 12px 0 4px; }
-.archetype p { margin: 0; color: #9bff8d; }
+.archetype { background: linear-gradient(135deg, #1c0707 0%, rgba(0,0,0,0.5) 100%); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 22px 24px; margin-bottom: 22px; }
+.archetype-title { font-family: 'Cinzel', 'Times New Roman', serif; color: #ffd24a; font-size: 28px; letter-spacing: 0.04em; margin: 0 0 10px; }
+.archetype-section { color: #a06262; font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; margin: 12px 0 4px; }
+.archetype p { margin: 0; color: #fff0ec; }
 /* Cursed chain */
 .cursed { background: rgba(40,4,4,0.55); border: 1px solid rgba(255,80,80,0.35); border-radius: 12px; padding: 22px 24px; margin-bottom: 22px; }
 .cursed-trail { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-family: 'Menlo', monospace; font-size: 14px; margin: 12px 0; }
-.cursed-step { background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 4px; color: #9bff8d; }
-.cursed-step.has-marks { border-color: #ff5f5f; color: #ff5f5f; }
-.cursed-marks { font-size: 10px; color: #3f7a3a; letter-spacing: 0.18em; margin-left: 4px; }
-.cursed-arrow { color: #3f7a3a; }
-.cursed-comment { font-style: italic; color: #ff5f5f; margin-top: 8px; }
+.cursed-step { background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 4px; color: #fff0ec; }
+.cursed-step.has-marks { border-color: #ffd24a; color: #ffd24a; }
+.cursed-marks { font-size: 10px; color: #a06262; letter-spacing: 0.18em; margin-left: 4px; }
+.cursed-arrow { color: #a06262; }
+.cursed-comment { font-style: italic; color: #ffd24a; margin-top: 8px; }
 /* Blast radius */
-.blast-table td.num { font-family: 'Menlo', monospace; text-align: right; color: #9bff8d; }
-.blast-table td.note { color: #3f7a3a; font-size: 12px; }
+.blast-table td.num { font-family: 'Menlo', monospace; text-align: right; color: #ff2d2d; }
+.blast-table td.note { color: #a06262; font-size: 12px; }
 /* Search */
-.search { background: #08200d; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 22px 24px; margin-bottom: 22px; }
-.search input { width: 100%; padding: 10px 14px; background: rgba(0,0,0,0.45); color: #9bff8d; border: 1px solid rgba(255,255,255,0.12); border-radius: 6px; font-family: 'Menlo', monospace; font-size: 14px; }
+.search { background: #1c0707; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 22px 24px; margin-bottom: 22px; }
+.search input { width: 100%; padding: 10px 14px; background: rgba(0,0,0,0.45); color: #fff0ec; border: 1px solid rgba(255,255,255,0.12); border-radius: 6px; font-family: 'Menlo', monospace; font-size: 14px; }
 .search-results { margin-top: 12px; max-height: 320px; overflow: auto; display: grid; gap: 6px; }
 .search-result { background: rgba(0,0,0,0.35); padding: 8px 12px; border-radius: 6px; font-family: 'Menlo', monospace; font-size: 13px; }
-.search-result .path { color: #3f7a3a; font-size: 11px; margin-top: 2px; white-space: pre-wrap; word-break: break-all; }
-.search-empty { color: #3f7a3a; font-style: italic; padding: 8px; }
+.search-result .path { color: #a06262; font-size: 11px; margin-top: 2px; white-space: pre-wrap; word-break: break-all; }
+.search-empty { color: #a06262; font-style: italic; padding: 8px; }
 
   body::before {
     content: "";
@@ -257,8 +257,9 @@ footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; 
     z-index: 9998;
   }
 
-      h1 { text-shadow: 0 0 12px rgba(155,255,141,0.55); }
-      .film-name { text-shadow: 0 0 18px rgba(155,255,141,0.35); }
+      h1 { font-weight: 400; letter-spacing: 0.05em; text-shadow: 0 0 12px rgba(255,45,45,0.7); }
+      .film-name { font-weight: 700; }
+      .title-card { box-shadow: inset 0 0 60px rgba(120,0,0,0.6); }
     </style>
 </head>
 <body>
@@ -267,13 +268,13 @@ footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; 
       <div class="logo">❯_</div>
       <div>
         <h1>DEPOCALYPSE</h1>
-        <p class="tagline">// THIS IS A PUBLIC INFORMATION FILM • DO NOT PANIC</p>
+        <p class="tagline">Crimson Studios presents — a Dependency in Velvet.</p>
       </div>
     </div>
     <div class="meta">
       <div><span class="mlabel">PROJECT</span><span class="mvalue">depocalypse@0.1.0</span></div>
       <div><span class="mlabel">TOOL</span><span class="mvalue">npm v3</span></div>
-      <div><span class="mlabel">GENERATED</span><span class="mvalue">2026-05-25T20:51:50.195Z</span></div>
+      <div><span class="mlabel">GENERATED</span><span class="mvalue">2026-05-26T18:04:51.101Z</span></div>
     </div>
   </header>
 
@@ -284,17 +285,17 @@ footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; 
       <div class="cert-meta">DEPOCALYPSE · A DEPENDENCY HORROR · BRITISH BOARD OF NPM CLASSIFICATION</div>
     </div>
     <div class="film-title">
-      <div class="film-emoji">🏚</div>
+      <div class="film-emoji">🛻</div>
       <div>
-        <div class="film-level">CLASSIFICATION 058 · GRIM</div>
-        <div class="film-name">NEW BUILD, OLD GRIEF</div>
-        <div class="film-desc">New build, old grief.</div>
+        <div class="film-level">CLASSIFICATION 054 · GRIM</div>
+        <div class="film-name">HUNGRY IN THE FOG</div>
+        <div class="film-desc">Glasgow, hunger, fog.</div>
         
       </div>
     </div>
     <div class="film-score">
-      <div class="gauge-bg"><div class="gauge-fill" style="width:58%"></div></div>
-      <div class="gauge-number">58<span class="of">/100</span> <span class="raw">raw 58.0 · lower is better</span></div>
+      <div class="gauge-bg"><div class="gauge-fill" style="width:54%"></div></div>
+      <div class="gauge-number">54<span class="of">/100</span> <span class="raw">raw 54.3 · lower is better</span></div>
       <div class="gauge-threshold">Threshold 80 · <span class="ok">PASS</span></div>
     </div>
   </section>
@@ -307,15 +308,15 @@ footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; 
     <div class="badge-showcase">
       <div class="badge-readme">
         <div class="badge-label">README badge — drop into any README <span class="muted small">(generated SVG)</span>:</div>
-        <a class="badge-frame" href="badges/readme.svg"><img src="badges/readme.svg" alt="New Build, Old Grief README badge" /></a>
+        <a class="badge-frame" href="badges/readme.svg"><img src="badges/readme.svg" alt="Hungry In The Fog README badge" /></a>
         <div class="badge-copy">
-          <code id="badge-md">![Depocalypse — New Build, Old Grief (58/100)](depocalypse-report/badges/readme.svg)</code>
+          <code id="badge-md">![Depocalypse — Hungry In The Fog (54/100)](depocalypse-report/badges/readme.svg)</code>
           <button type="button" class="badge-copy-btn" data-copy-target="badge-md">Copy markdown</button>
         </div>
       </div>
       <details class="badge-poster">
         <summary>Show collector poster (1200×300)</summary>
-        <a class="badge-frame poster" href="badges/poster.svg"><img src="badges/poster.svg" alt="New Build, Old Grief collector poster" /></a>
+        <a class="badge-frame poster" href="badges/poster.svg"><img src="badges/poster.svg" alt="Hungry In The Fog collector poster" /></a>
         <p class="muted small">The cinematic 1200×300 poster sits in <code>badges/poster.svg</code>. Use it for blog posts, release notes, and screenshots.</p>
       </details>
     </div>
@@ -324,27 +325,27 @@ footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; 
       
     <div class="collect-card adjacent grim">
       <div class="collect-card-arrow">← cleaner</div>
-      <div class="collect-badge-emoji small">🏥</div>
-      <div class="collect-card-score small">057</div>
-      <div class="collect-card-title small">Hospital Blackout</div>
+      <div class="collect-badge-emoji small">🪞</div>
+      <div class="collect-card-score small">053</div>
+      <div class="collect-card-title small">Repeat The Name</div>
     </div>
       
     <div class="collect-card current grim">
-      <div class="collect-badge-emoji">🏚</div>
-      <div class="collect-card-score">058</div>
-      <div class="collect-card-title">New Build, Old Grief</div>
-      <div class="collect-card-sub">The house arrived furnished</div>
+      <div class="collect-badge-emoji">🛻</div>
+      <div class="collect-card-score">054</div>
+      <div class="collect-card-title">Hungry In The Fog</div>
+      <div class="collect-card-sub">Glasgow, allegedly</div>
       <div class="collect-card-rarity">grim</div>
     </div>
       
     <div class="collect-card adjacent grim">
       <div class="collect-card-arrow">worse →</div>
-      <div class="collect-badge-emoji small">🪟</div>
-      <div class="collect-card-score small">059</div>
-      <div class="collect-card-title small">Structural Decay</div>
+      <div class="collect-badge-emoji small">🍄</div>
+      <div class="collect-card-score small">055</div>
+      <div class="collect-card-title small">Fungal Pupil</div>
     </div>
     </div>
-    <p class="collect-distance">Distance to Cornetto Clean: <strong>58 points of regret</strong></p>
+    <p class="collect-distance">Distance to Cornetto Clean: <strong>54 points of regret</strong></p>
     <p class="collect-motto"><em>Every dependency removed is one step closer to the Cornetto.</em></p>
   </section>
 
@@ -660,7 +661,7 @@ footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; 
   
   <section class="block vhs">
     <h2>On the back of the box</h2>
-    <div class="vhsgrid"><div class="vhsstat"><div class="vhslabel">Certificate</div><div class="vhsvalue">18 — Things are getting worse.</div></div><div class="vhsstat"><div class="vhslabel">Survival probability</div><div class="vhsvalue">42%</div></div><div class="vhsstat"><div class="vhslabel">Time until npm install regret</div><div class="vhsvalue">before the next release branch</div></div><div class="vhsstat"><div class="vhslabel">Recommended backup maintainers</div><div class="vhsvalue">4 people, ideally on different continents</div></div><div class="vhsstat"><div class="vhslabel">Recommended audience</div><div class="vhsvalue">Channel 4 after the watershed.</div></div></div>
+    <div class="vhsgrid"><div class="vhsstat"><div class="vhslabel">Certificate</div><div class="vhsvalue">18 — Things are getting worse.</div></div><div class="vhsstat"><div class="vhslabel">Survival probability</div><div class="vhsvalue">46%</div></div><div class="vhsstat"><div class="vhslabel">Time until npm install regret</div><div class="vhsvalue">before the next release branch</div></div><div class="vhsstat"><div class="vhslabel">Recommended backup maintainers</div><div class="vhsvalue">4 people, ideally on different continents</div></div><div class="vhsstat"><div class="vhslabel">Recommended audience</div><div class="vhsvalue">Channel 4 after the watershed.</div></div></div>
   </section>
 
   <section class="cards">
@@ -674,7 +675,7 @@ footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; 
     <div class="card"><div class="cardlabel">Duplicates</div><div class="cardvalue">29</div></div>
     <div class="card"><div class="cardlabel">Install scripts</div><div class="cardvalue">3</div></div>
     <div class="card"><div class="cardlabel">Git deps</div><div class="cardvalue">0</div></div>
-    <div class="card"><div class="cardlabel">Install dir</div><div class="cardvalue">109.5 MB</div></div>
+    <div class="card"><div class="cardlabel">Install dir</div><div class="cardvalue">(skipped)</div></div>
     <div class="card"><div class="cardlabel">Lockfile</div><div class="cardvalue">102.3 KB</div></div>
   </section>
 
@@ -687,7 +688,7 @@ footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; 
   <section class="block">
     <h2>Developer Chastisement</h2>
     <div class="chastise">
-      <p class="headline">🏚  New Build, Old Grief — score 58/100. New build, old grief.</p>
+      <p class="headline">🛻  Hungry In The Fog — score 54/100. Glasgow, hunger, fog.</p>
       <ul><li>199 unique packages. Modest, by modern standards. Still alarming.</li><li>29 packages installed at multiple versions. Tidy, this is not.</li><li>3 install scripts detected, including esbuild. Always reassuring.</li><li>Maximum depth 9. Not yet a concern. Watch this space.</li><li>Every dependency removed is one step closer to the Cornetto.</li></ul>
     </div>
   </section>
@@ -754,10 +755,10 @@ footer { text-align: center; color: #3f7a3a; margin-top: 32px; font-size: 13px; 
       <div class="factor">
         <div class="frow">
           <div class="flabel">Install directory size on disk</div>
-          <div class="fvalue">3.7 / 10</div>
+          <div class="fvalue">0.0 / 10</div>
         </div>
-        <div class="fbarbg"><div class="fbar" style="width:37%"></div></div>
-        <div class="fdetail muted">109.5 MB on disk</div>
+        <div class="fbarbg"><div class="fbar" style="width:0%"></div></div>
+        <div class="fdetail muted">Not surfaced by this scanner (no penalty applied).</div>
       </div>
       <div class="factor">
         <div class="frow">

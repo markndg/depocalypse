@@ -498,7 +498,7 @@ export const motifs: Record<string, (m: MotifContext) => string> = {
   <circle cx="38" cy="32" r="3" fill="${escAttr(shadow)}"/>
 </g>`;
   },
-  /** Candelabra — Hammer-horror vibe. */
+  /** Candelabra — crimson-gothic studio vibe. */
   candelabra: ({ cx, cy, size, accent, shadow }) => {
     const s = size / 64;
     return `<g transform="translate(${cx - size / 2},${cy - size / 2}) scale(${s})">

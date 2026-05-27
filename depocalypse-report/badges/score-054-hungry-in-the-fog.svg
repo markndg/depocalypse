@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120" role="img" aria-label="Depocalypse classification 54/100 — Hungry In The Fog">
+  <title>Depocalypse classification 54/100 — Hungry In The Fog</title>
+  <desc>Glasgow, hunger, fog.</desc>
+<defs>
+
+<filter id="r6ea1f1-grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="2" seed="13"/>
+  <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.22 0"/>
+</filter>
+</defs>
+  <rect x="0" y="0" width="420" height="120" fill="#100404"/>
+  <!-- Vertical red drip -->
+  <rect x="0" y="0" width="420" height="6" fill="#ff2d2d"/>
+  <path d="M0 6 Q 30 22 0 38 Z" fill="#ff2d2d"/>
+  <path d="M420 6 Q 390 22 420 38 Z" fill="#ff2d2d"/>
+
+  <!-- Poster panel -->
+  <rect x="14" y="14" width="392" height="92" rx="3" fill="rgba(255,255,255,0.03)" stroke="#ffd24a" stroke-width="1"/>
+
+  <text x="24" y="24" fill="#ffd24a" font-family="ui-monospace, Menlo, monospace" font-size="8" letter-spacing="0.32em">CASTLE PRESENTS</text>
+  <g>
+  <text x="24" y="50" fill="#f0d8b0" font-family="'Helvetica Neue','Arial Black','Impact',sans-serif" font-weight="900" font-size="19" letter-spacing="0.02em"><tspan x="24" dy="0">HUNGRY IN THE FOG</tspan></text>
+  <text x="24" y="62" fill="#7a4a18" font-family="ui-monospace, Menlo, monospace" font-size="9" letter-spacing="0.16em">GLASGOW, ALLEGEDLY</text>
+</g>
+  <g transform="translate(24,84) rotate(-5 70 11)">
+  <rect x="0" y="0" width="140" height="22" fill="none" stroke="#ff2d2d" stroke-width="2.5" rx="4" opacity="0.95"/>
+  <text x="70" y="12" text-anchor="middle" dominant-baseline="middle" fill="#ff2d2d" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="13.64" letter-spacing="0.12em">CURSED</text>
+</g>
+
+  <g transform="translate(310,0)">
+  <text x="50" y="56" text-anchor="middle" fill="#ffd24a" font-family="ui-monospace, Menlo, Consolas, monospace" font-weight="700" font-size="44" letter-spacing="0.04em">054</text>
+  <text x="50" y="74" text-anchor="middle" fill="#7a4a18" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" letter-spacing="0.3em">/ 100</text>
+  <g class="bbfc">
+  <rect x="41" y="87" width="18" height="18" rx="4" fill="#ffd24a" stroke="#f0d8b0" stroke-width="2"/>
+  <text x="50" y="97.44" text-anchor="middle" dominant-baseline="middle" fill="#100404" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-weight="700" font-size="8.3" letter-spacing="0.04em">18</text>
+</g>
+</g>
+  <g opacity="0.55">
+    <g transform="translate(282,60)">
+  <rect x="-28" y="-28" width="56" height="56" fill="#100404" stroke="#ffd24a" stroke-width="2"/>
+  <line x1="-28" y1="-9.24" x2="28" y2="-9.24" stroke="#ffd24a" stroke-width="1"/>
+  <line x1="-28" y1="9.24" x2="28" y2="9.24" stroke="#ffd24a" stroke-width="1"/>
+  <line x1="-9.24" y1="-28" x2="-9.24" y2="28" stroke="#ffd24a" stroke-width="1"/>
+  <line x1="9.24" y1="-28" x2="9.24" y2="28" stroke="#ffd24a" stroke-width="1"/>
+  <circle r="5.04" fill="#ffd24a"/>
+</g>
+  </g>
+  <rect x="0" y="0" width="420" height="120" filter="url(#r6ea1f1-grain)" opacity="0.25"/>
+  <text x="24" y="114" fill="#7a4a18" font-family="ui-monospace, Menlo, monospace" font-size="8" letter-spacing="0.22em">DEPOCALYPSE · LOWER IS BETTER</text>
+
+</svg>

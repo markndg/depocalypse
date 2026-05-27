@@ -122,11 +122,13 @@ const THEMES: Record<ThemeName, Theme> = {
   },
 
   /**
-   * Slasher: Hammer Horror — deep crimson velvet, gold trim, gothic serif.
+   * Slasher: crimson gothic studio horror — deep crimson velvet, gold
+   * trim, gothic serif. Original homage to British studio horror
+   * aesthetics, no franchise branding.
    */
   slasher: {
     name: "slasher",
-    label: "HAMMER",
+    label: "CRIMSON",
     background: "#0c0303",
     text: "#fff0ec",
     muted: "#a06262",
@@ -141,7 +143,7 @@ const THEMES: Record<ThemeName, Theme> = {
       .title-card { box-shadow: inset 0 0 60px rgba(120,0,0,0.6); }
     `,
     gaugeGradient: "linear-gradient(90deg,#3a0606,#ff2d2d,#ffd24a)",
-    tagline: "Hammer Horror presents — a Dependency in Crimson.",
+    tagline: "Crimson Studios presents — a Dependency in Velvet.",
   },
 };
 

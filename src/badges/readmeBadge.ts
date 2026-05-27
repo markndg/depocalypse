@@ -158,8 +158,8 @@ function layoutForFamily(family: FilmBadgeFamily): Layout {
       return layoutPubSign;
     case "ghost-story":
       return layoutVhsSpine;
-    case "hammer-horror":
-      return layoutHammerPosterStrip;
+    case "crimson-gothic":
+      return layoutCrimsonPosterStrip;
     case "infection":
       return layoutHazardLabel;
     case "folk-horror":
@@ -429,8 +429,8 @@ function layoutVhsSpine(ctx: LayoutContext): string {
   ${footerLine(ctx, 24, README_BADGE_HEIGHT - 6)}`;
 }
 
-/** Hammer Horror — poster strip with red bleed. */
-function layoutHammerPosterStrip(ctx: LayoutContext): string {
+/** Crimson Gothic — poster strip with red bleed (studio horror homage). */
+function layoutCrimsonPosterStrip(ctx: LayoutContext): string {
   const ns = ctx.ns;
   const palette = ctx.theme.palette;
   return `${defs(grainFilter(`${ns}-grain`, 0.22, 0.95, 13))}

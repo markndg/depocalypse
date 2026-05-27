@@ -4,9 +4,9 @@ import { formatBytes } from "../utils/size.js";
 /**
  * Generate deterministic, dryly British chastisement from a scan.
  *
- * Tone: weary senior engineer, mildly judgemental pub conversation, vintage
- * Top Gear sarcasm, Simon Pegg-flavoured narration. No randomness; identical
- * scans produce identical text so CI stays stable.
+ * Tone: weary senior engineer, mildly judgemental pub conversation,
+ * deadpan motoring-journalist sarcasm, suburban-British narration. No
+ * randomness; identical scans produce identical text so CI stays stable.
  *
  * When `noFun` is true, all jokes are replaced with neutral, factual
  * descriptions of the same signals.

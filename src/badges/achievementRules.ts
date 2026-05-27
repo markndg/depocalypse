@@ -362,7 +362,7 @@ export const ACHIEVEMENT_RULES: AchievementRule[] = [
       return {
         current: `score ${s.total}, ${unknownLic} unknown licences`,
         requirement: "score 41–65 AND ≥ 20 unknown licences",
-        howTo: "Land between Hammer Horror and folk-horror, with at least 20 unlicensed packages.",
+        howTo: "Land between crimson-gothic and folk-horror, with at least 20 unlicensed packages.",
         distance,
       };
     },
@@ -475,7 +475,7 @@ export const ACHIEVEMENT_RULES: AchievementRule[] = [
     title: "Corporate Séance",
     rarity: "rare",
     description: "Licences? In this economy? Speak to the void instead.",
-    visualThemeId: "hammer-poster",
+    visualThemeId: "crimson-poster",
     emoji: "🕴",
     evaluate(r) {
       const unknown = r.summary.unknownLicenseCount;

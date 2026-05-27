@@ -637,7 +637,7 @@ code { font-family: 'Menlo', 'Consolas', monospace; background: rgba(255,255,255
 .meta .mlabel { color: ${theme.muted}; margin-right: 8px; }
 .meta .mvalue { color: ${theme.text}; }
 .meta > div { display: contents; }
-/* ----- Cinematic title card (Hammer Horror / VHS rental sleeve) ----- */
+/* ----- Cinematic title card (crimson-gothic studio / VHS rental sleeve) ----- */
 .title-card {
   position: relative;
   background: ${theme.surface};

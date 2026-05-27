@@ -80,8 +80,8 @@ function pickLayout(
     case "bbfc-certificate":
     case "public-information":
       return layoutPublicInformation(theme, displayScore, brand, ns);
-    case "hammer-poster":
-      return layoutHammerPoster(theme, displayScore, brand, ns);
+    case "crimson-poster":
+      return layoutCrimsonPoster(theme, displayScore, brand, ns);
     case "folk-parchment":
       return layoutFolkParchment(theme, displayScore, brand, ns);
     case "infection-warning":
@@ -558,7 +558,7 @@ function layoutTapeSpine(theme: FilmTheme, displayScore: number, brand: string, 
   return layoutArtLeftCinematic(theme, displayScore, brand, ns, artBg, artContent);
 }
 
-function layoutHammerPoster(theme: FilmTheme, displayScore: number, brand: string, ns: string): string {
+function layoutCrimsonPoster(theme: FilmTheme, displayScore: number, brand: string, ns: string): string {
   const p = theme.palette;
   const motif = renderMotif(theme.motif, p, 190, 150);
   const artBg = p.background;

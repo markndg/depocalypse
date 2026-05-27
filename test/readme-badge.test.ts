@@ -130,7 +130,7 @@ describe("README badge — landmark theme treatments", () => {
 
   it("You Opened It badge contains puzzle / chain motif metadata", () => {
     const theme = getBadgeTheme(CLASSIFICATION_TABLE[51]!);
-    expect(theme.family).toBe("hammer-horror");
+    expect(theme.family).toBe("crimson-gothic");
     expect(theme.motif).toBe("puzzle-cube");
     const svg = readme(51);
     expect(svg.toUpperCase()).toContain("YOU OPENED IT");

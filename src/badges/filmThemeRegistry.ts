@@ -13,7 +13,7 @@ import type { HorrorClassification } from "../types.js";
  *   - The Cornetto trilogy and other landmarks each get a bespoke
  *     entry.
  *   - Every other score lives in a family (`ghost-story`,
- *     `hammer-horror`, `infection`, …) and varies by motif, accent,
+ *     `crimson-gothic`, `infection`, …) and varies by motif, accent,
  *     and distress level — but never deviates from the family's
  *     base aesthetic.
  *   - Beyond Repair (raw > 100) lives in `industrial-failure`
@@ -25,7 +25,7 @@ export type FilmBadgeFamily =
   | "police-evidence"
   | "pub-alien"
   | "ghost-story"
-  | "hammer-horror"
+  | "crimson-gothic"
   | "infection"
   | "folk-horror"
   | "cosmic"
@@ -200,7 +200,7 @@ const HUNTED: FilmBadgeTheme = {
 
 const YOU_OPENED_IT: FilmBadgeTheme = {
   id: "you-opened-it",
-  family: "hammer-horror",
+  family: "crimson-gothic",
   palette: {
     bg: "#100404",
     fg: "#f0d8b0",
@@ -396,7 +396,7 @@ const FAMILY_TEMPLATES: FamilyTemplate[] = [
     band: [31, 50],
   },
   {
-    family: "hammer-horror",
+    family: "crimson-gothic",
     palette: {
       bg: "#100404",
       fg: "#f0d8b0",
@@ -546,7 +546,7 @@ function familyStamp(family: FilmBadgeFamily, score: number): string {
       return "UNSETTLED";
     case "infection":
       return "QUARANTINE";
-    case "hammer-horror":
+    case "crimson-gothic":
       return "CURSED";
     case "folk-horror":
       return "PARISH NOTICE";
@@ -647,7 +647,7 @@ export function themeForAchievementRarity(
     case "rare":
       return {
         id: `achievement-${rarity}`,
-        family: "hammer-horror",
+        family: "crimson-gothic",
         palette: {
           bg: "#160a26",
           fg: "#f0e2ff",
