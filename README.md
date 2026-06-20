@@ -8,7 +8,7 @@
 
 ![Depocalypse — current self-scan](depocalypse-report/badges/readme.svg)
 
-## Dependency sprawl, visualised.
+## How terrifying is your dependency tree?
 
 **A dependency horror scanner for modern software projects.**
 

@@ -1,28 +1,34 @@
 {
   "name": "depocalypse",
-  "version": "0.1.0",
-  "description": "A comedic but useful dependency horror visualizer for Node.js projects. Scan your dependency tree and discover the cosmic terror within.",
+  "version": "0.1.1",
+  "description": "Dependency sprawl, visualised. A dependency horror scanner for modern software projects.",
   "keywords": [
     "cli",
     "dependencies",
-    "npm",
-    "audit",
-    "visualizer",
-    "horror",
+    "dependency-risk",
+    "dependency-graph",
+    "supply-chain",
     "lockfile",
     "package-lock",
+    "npm",
+    "pnpm",
+    "python",
+    "rust",
+    "go",
+    "audit",
     "report",
-    "badge"
+    "badge",
+    "visualizer"
   ],
   "license": "MIT",
-  "author": "Depocalypse contributors",
-  "homepage": "https://github.com/depocalypse/depocalypse#readme",
+  "author": "Mark Griffiths",
+  "homepage": "https://github.com/markndg/depocalypse#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/depocalypse/depocalypse.git"
+    "url": "git+https://github.com/markndg/depocalypse.git"
   },
   "bugs": {
-    "url": "https://github.com/depocalypse/depocalypse/issues"
+    "url": "https://github.com/markndg/depocalypse/issues"
   },
   "type": "module",
   "bin": {
