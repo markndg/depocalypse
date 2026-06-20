@@ -1,25 +1,77 @@
 # Depocalypse
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![Release](https://img.shields.io/github/v/release/markndg/depocalypse?style=flat-square&color=111111&label=release)](https://github.com/markndg/depocalypse/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/markndg/depocalypse/ci.yml?style=flat-square&label=build)](https://github.com/markndg/depocalypse/actions)
+[![Platforms](https://img.shields.io/badge/platforms-linux%20·%20macOS%20·%20windows-111111?style=flat-square)](https://github.com/markndg/depocalypse)
+[![Dependency Risk](https://img.shields.io/badge/category-dependency%20risk-8B5CF6?style=flat-square)](https://github.com/markndg/depocalypse)
+
 ![Depocalypse — current self-scan](depocalypse-report/badges/readme.svg)
 
-**A comedic but genuinely useful dependency horror visualiser.**
+## Dependency sprawl, visualised.
 
-Run it in any repo. Depocalypse detects your ecosystem (JavaScript, Python, Rust, Go, …), reads manifests and lockfiles where supported, and scores the project from **0 (Cornetto Clean — the gold standard) to 100 (No Recovery Plan)**. You get a polished terminal report, a static HTML report, a **collectible README-size badge per score**, an optional 1200×300 collector poster, and a badge gallery. No server. No paid APIs. No fake CVE claims — only **risk signals** and heuristics, scored deterministically.
+**A dependency horror scanner for modern software projects.**
 
-> **Every score has a collectible badge. The Cornetto badges (0/1/2) are the clean-code chase cards.**
-> Every classification is themed as a tiny British genre artefact — Cornetto Clean gets a green CRT survival note, Greater Good a red-and-blue police evidence label, No Recovery Plan a civil-defence leaflet, Beyond Repair a rusted REFUSED plate.
+Depocalypse scans your repository and answers a simple question:
 
-Experimental scanners never pretend unsupported data is complete — reports show **scanner confidence**, **supported features**, and **missing signals**. Unavailable signals do not penalise your score.
+> How much dependency risk have you accidentally accumulated?
 
-**Lower is better.** Every integer from 0 to 100 unlocks a different classification and a different badge. The Cornetto Trilogy (0/1/2) is **legendary clean** — genuinely hard to earn. Most modern projects start somewhere in *unsettling* and have to work their way back.
+Unlike vulnerability scanners, Depocalypse focuses on:
+
+- Dependency complexity
+- Supply-chain risk
+- Maintenance burden
+- Architectural drift
+- Package ecosystem hygiene
+
+Run it against any repository and get:
+
+- A dependency horror score (0–100)
+- A polished HTML report
+- Dependency explanations and risk signals
+- Collectible README badges
+- CI-friendly output
+- A surprisingly judgemental opinion of your package choices
+
+No accounts. No SaaS. No API keys. No vulnerability databases.
+
+---
+
+## Why?
+
+Most projects do not become difficult to maintain because of a single CVE.
+
+They become difficult because:
+
+- Thousands of transitive dependencies appeared over time.
+- Deprecated packages never got removed.
+- Multiple versions of the same package are installed.
+- Nobody remembers why a dependency exists.
+- The supply chain became too large to reason about.
+
+Depocalypse makes that visible.
+
+---
+
+## Example output
+
+```text
+🕯 DEVOUT, ALARMING
+
+16/100 (lower is better)
+
+Distance to Cornetto Clean: 16 points of regret
+
+Every dependency removed is one step closer to the Cornetto.
+```
+
+Every score unlocks a unique classification and collectible badge.
+
+The **Cornetto Trilogy (0, 1, 2)** represents genuinely exceptional dependency hygiene and is deliberately difficult to earn.
 
 > Every dependency removed is one step closer to the Cornetto.
 
 Tone: dry British humour. Tea is implied.
-
-```bash
-npx depocalypse
-```
 
 ---
 
@@ -35,32 +87,8 @@ npx depocalypse scan
 # HTML report → depocalypse-report/index.html
 npx depocalypse report
 
-# README badge — hand-designed PNG for the 11 hero classifications,
-# generated SVG fallback for every other score.
-#   depocalypse-report/badges/readme.png   ← primary (when atlas covers this score)
-#   depocalypse-report/badges/readme.svg   ← always written, as a fallback
-#   depocalypse-report/horror-badge.{png,svg}  ← legacy slot, mirrors the primary
-npx depocalypse badge          # auto: PNG if available, SVG otherwise
-npx depocalypse badge --svg    # force the generated SVG
-npx depocalypse badge --png    # require the premium atlas PNG
-
-# Collector poster (1200×300)
-#   depocalypse-report/badges/poster.svg
-npx depocalypse badge --poster
-
-# Every classification 0..100 + Beyond Repair as embeddable artefacts
-#   PNG for hero scores (0/1/2/31/33/51/61/71/81/100/101)
-#   SVG fallback for every other score
-npx depocalypse badges --all-classifications
-
-# Full badge set (README + poster + earned achievement README badges)
-npx depocalypse badges
-
-# Copy-paste-ready Markdown for your README
-npx depocalypse badges --readme
-
-# Generate every classification badge (101 + hidden) + gallery.html
-npx depocalypse badges --gallery
+# README badge
+npx depocalypse badge
 
 # Why is lodash here?
 npx depocalypse why lodash
@@ -68,7 +96,7 @@ npx depocalypse why lodash
 # Environment / lockfile check
 npx depocalypse doctor
 
-# Force a specific ecosystem (multi-language repos)
+# Force a specific ecosystem
 npx depocalypse scan --ecosystem python
 npx depocalypse scan --ecosystem rust
 npx depocalypse scan --ecosystem js
@@ -76,6 +104,8 @@ npx depocalypse scan --ecosystem js
 # Scan every detected ecosystem
 npx depocalypse scan --all
 ```
+
+---
 
 ### Install locally
 
